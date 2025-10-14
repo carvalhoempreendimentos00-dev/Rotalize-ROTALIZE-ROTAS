@@ -152,6 +152,62 @@
     font-weight: 500;
   }
 
+  /* Regras específicas para textos em caixas brancas/claras */
+  .bg-white *,
+  .bg-gray-50 *,
+  .bg-gray-100 *,
+  .bg-slate-50 *,
+  .bg-slate-100 *,
+  [style*="background-color: white"] *,
+  [style*="background-color: #fff"] *,
+  [style*="background-color: #ffffff"] *,
+  [style*="background: white"] *,
+  [style*="background: #fff"] *,
+  [style*="background: #ffffff"] * {
+    color: #000000 !important;
+    font-weight: 600 !important;
+  }
+
+  /* Caixas brancas específicas */
+  .white-box,
+  .light-box,
+  .bg-light {
+    background-color: white !important;
+  }
+
+  .white-box *,
+  .light-box *,
+  .bg-light * {
+    color: #000000 !important;
+    font-weight: 600 !important;
+  }
+
+  /* Para elementos com fundo claro que precisam de texto escuro */
+  .text-dark-on-light {
+    color: #000000 !important;
+    font-weight: 600 !important;
+  }
+
+  /* Elementos específicos que podem ter fundo branco */
+  .card.bg-white,
+  .card[style*="background"],
+  div[style*="background-color: white"],
+  div[style*="background-color: #fff"],
+  div[style*="background: white"],
+  div[style*="background: #fff"] {
+    color: #000000 !important;
+  }
+
+  .card.bg-white *,
+  .card[style*="background"] *,
+  div[style*="background-color: white"] *,
+  div[style*="background-color: #fff"] *,
+  div[style*="background: white"] *,
+  div[style*="background: #fff"] * {
+    color: #000000 !important;
+    font-weight: 600 !important;
+  }
+
   /* Idle timer warning animation */
   @keyframes pulse-warning {
     0%, 100% {

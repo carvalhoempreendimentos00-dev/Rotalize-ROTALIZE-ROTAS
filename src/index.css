@@ -1,0 +1,296 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Rotas Braz Design System - Orange-themed with 3D effects */
+
+@layer base {
+  :root {
+    /* Core Background Colors */
+    --background: 0 0% 100%;
+    --foreground: 30 20% 15%;
+
+    /* Card System */
+    --card: 0 0% 100%;
+    --card-foreground: 30 20% 15%;
+
+    /* Popover System */
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 20% 15%;
+
+    /* Orange Primary System */
+    --primary: 25 95% 53%;  /* Vibrant Orange */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 25 100% 60%;
+    --primary-dark: 25 85% 45%;
+
+    /* Secondary System */
+    --secondary: 30 25% 96%;
+    --secondary-foreground: 30 20% 15%;
+
+    /* Muted System */
+    --muted: 30 15% 95%;
+    --muted-foreground: 30 15% 45%;
+
+    /* Accent System */
+    --accent: 25 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Status Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Interactive Elements */
+    --border: 30 20% 90%;
+    --input: 30 20% 95%;
+    --ring: 25 95% 53%;
+
+    /* Design System Tokens */
+    --radius: 0.75rem;
+    
+    /* 3D Effects & Shadows */
+    --shadow-3d: 0 8px 32px hsl(var(--primary) / 0.3), 0 4px 16px hsl(var(--primary) / 0.2);
+    --shadow-3d-hover: 0 12px 48px hsl(var(--primary) / 0.4), 0 6px 24px hsl(var(--primary) / 0.3);
+    --shadow-glow: 0 0 40px hsl(var(--primary-glow) / 0.6);
+    --shadow-soft: 0 4px 20px hsl(30 20% 15% / 0.1);
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-background: linear-gradient(180deg, hsl(var(--background)), hsl(30 15% 98%));
+    
+    /* Animations */
+    --transition-smooth: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --transition-bounce: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@layer components {
+  /* 3D Text Effects */
+  .text-3d {
+    text-shadow: 
+      0 1px 0 hsl(var(--primary-dark)),
+      0 2px 0 hsl(var(--primary-dark)),
+      0 3px 0 hsl(var(--primary-dark)),
+      0 4px 8px hsl(var(--primary) / 0.3),
+      0 8px 16px hsl(var(--primary) / 0.2);
+    transform: perspective(500px) rotateX(15deg);
+  }
+
+  .text-glow {
+    text-shadow: 
+      0 0 20px hsl(var(--primary-glow) / 0.8),
+      0 0 40px hsl(var(--primary-glow) / 0.6),
+      0 0 60px hsl(var(--primary-glow) / 0.4);
+  }
+
+  /* Idle timer warning animation */
+  @keyframes pulse-warning {
+    0%, 100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.8;
+      transform: scale(1.05);
+    }
+  }
+
+  /* 3D Button Effects */
+  .btn-3d {
+    background: var(--gradient-primary);
+    box-shadow: var(--shadow-3d);
+    transform: translateY(0);
+    transition: var(--transition-smooth);
+    border: none;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-3d:hover {
+    box-shadow: var(--shadow-3d-hover);
+    transform: translateY(-2px);
+  }
+
+  .btn-3d:active {
+    transform: translateY(1px);
+    box-shadow: var(--shadow-3d);
+  }
+
+  /* Floating Animation */
+  .floating {
+    animation: floating 3s ease-in-out infinite;
+  }
+
+  @keyframes floating {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    33% { transform: translateY(-10px) rotate(2deg); }
+    66% { transform: translateY(-5px) rotate(-2deg); }
+  }
+
+  /* Screen Split Animation */
+  .split-left {
+    animation: splitLeft 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+
+  .split-right {
+    animation: splitRight 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+
+  @keyframes splitLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+  }
+
+  @keyframes splitRight {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(100%); }
+  }
+
+  /* Fade Animations */
+  .fade-in {
+    animation: fadeIn 1s ease-out forwards;
+  }
+
+  .fade-out {
+    animation: fadeOut 0.8s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+
+  @keyframes fadeOut {
+    from { opacity: 1; transform: scale(1); }
+    to { opacity: 0; transform: scale(0.95); }
+  }
+
+  /* Scale In Animation */
+  .scale-in {
+    animation: scaleIn 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+  }
+
+  @keyframes scaleIn {
+    from { 
+      opacity: 0; 
+      transform: scale(0.3) translateY(50px);
+    }
+    to { 
+      opacity: 1; 
+      transform: scale(1) translateY(0);
+    }
+  }
+
+  /* Pin pulsing animation */
+  @keyframes pulse {
+    0% {
+      box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.7);
+    }
+    70% {
+      box-shadow: 0 0 0 10px rgba(37, 99, 235, 0);
+    }
+    100% {
+      box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+    }
+  }
+}
+
+/* Mapbox GL JS fixes */
+.mapboxgl-map {
+  width: 100% !important;
+  height: 100% !important;
+  position: relative !important;
+}
+
+.mapboxgl-canvas {
+  width: 100% !important;
+  height: 100% !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+
+.mapboxgl-canvas-container {
+  width: 100% !important;
+  height: 100% !important;
+  position: relative !important;
+}
+
+/* Ensure parent containers have proper sizing */
+.mapboxgl-map * {
+  box-sizing: border-box;
+}
+
+/* Fix for Select components in dialogs */
+[data-radix-popper-content-wrapper] {
+  z-index: 1000 !important;
+}
+
+[data-radix-select-content] {
+  z-index: 1000 !important;
+  position: relative !important;
+}

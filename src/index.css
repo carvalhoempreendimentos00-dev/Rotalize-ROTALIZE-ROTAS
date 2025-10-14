@@ -7,75 +7,76 @@
 @layer base {
   :root {
     /* Core Background Colors */
-    --background: 0 0% 8%;  /* Preto escuro */
-    --foreground: 0 0% 95%; /* Branco para textos */
+    --background: 0 0% 6%;  /* Preto mais escuro para melhor contraste */
+    --foreground: 0 0% 98%; /* Branco mais brilhante para textos */
 
     /* Card System */
-    --card: 0 0% 12%;  /* Preto um pouco mais claro */
-    --card-foreground: 0 0% 95%; /* Branco */
+    --card: 0 0% 10%;  /* Preto um pouco mais claro */
+    --card-foreground: 0 0% 96%; /* Branco brilhante */
 
     /* Popover System */
-    --popover: 0 0% 12%;
-    --popover-foreground: 0 0% 95%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 96%;
 
-    /* Light Blue Primary System (para botões) */
-    --primary: 200 100% 70%;  /* Azul claro vibrante */
-    --primary-foreground: 0 0% 100%; /* Branco */
-    --primary-glow: 200 100% 80%;
-    --primary-dark: 200 90% 60%;
+    /* Gold Primary System (priorizando dourado para botões) */
+    --primary: 45 100% 65%;  /* Dourado vibrante como primário */
+    --primary-foreground: 0 0% 8%; /* Preto para contraste no dourado */
+    --primary-glow: 45 100% 75%;
+    --primary-dark: 45 90% 55%;
 
-    /* Secondary System (tons de preto/cinza) */
-    --secondary: 0 0% 15%;
-    --secondary-foreground: 0 0% 95%;
+    /* Light Blue Secondary System */
+    --secondary: 200 100% 70%;  /* Azul claro como secundário */
+    --secondary-foreground: 0 0% 100%; /* Branco */
 
-    /* Muted System */
-    --muted: 0 0% 18%;
-    --muted-foreground: 0 0% 70%;
+    /* Muted System - melhor contraste */
+    --muted: 0 0% 20%; /* Mais claro para melhor legibilidade */
+    --muted-foreground: 0 0% 85%; /* Texto mais brilhante */
 
     /* Gold Accent System */
-    --accent: 45 100% 60%;  /* Dourado vibrante */
-    --accent-foreground: 0 0% 10%; /* Preto para contraste */
+    --accent: 45 100% 70%;  /* Dourado ainda mais vibrante */
+    --accent-foreground: 0 0% 8%; /* Preto para contraste */
 
     /* Status Colors */
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    /* Interactive Elements */
-    --border: 0 0% 25%;
-    --input: 0 0% 15%;
-    --ring: 200 100% 70%; /* Azul claro para focus */
+    /* Interactive Elements - melhor visibilidade */
+    --border: 0 0% 30%; /* Bordas mais visíveis */
+    --input: 0 0% 12%; /* Input com fundo mais claro */
+    --ring: 45 100% 70%; /* Dourado para focus */
 
     /* Design System Tokens */
     --radius: 0.75rem;
     
-    /* 3D Effects & Shadows com novas cores */
-    --shadow-3d: 0 8px 32px hsl(var(--primary) / 0.3), 0 4px 16px hsl(var(--primary) / 0.2);
-    --shadow-3d-hover: 0 12px 48px hsl(var(--primary) / 0.4), 0 6px 24px hsl(var(--primary) / 0.3);
-    --shadow-glow: 0 0 40px hsl(var(--accent) / 0.6); /* Glow dourado */
-    --shadow-soft: 0 4px 20px hsl(0 0% 0% / 0.3);
+    /* 3D Effects & Shadows com dourado */
+    --shadow-3d: 0 8px 32px hsl(var(--primary) / 0.4), 0 4px 16px hsl(var(--primary) / 0.3);
+    --shadow-3d-hover: 0 12px 48px hsl(var(--primary) / 0.5), 0 6px 24px hsl(var(--primary) / 0.4);
+    --shadow-glow: 0 0 40px hsl(var(--accent) / 0.8); /* Glow dourado mais forte */
+    --shadow-soft: 0 4px 20px hsl(0 0% 0% / 0.4);
 
     /* Gradients */
     --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
-    --gradient-background: linear-gradient(180deg, hsl(var(--background)), hsl(0 0% 12%));
-    --gradient-gold: linear-gradient(135deg, hsl(var(--accent)), hsl(45 100% 70%));
+    --gradient-background: linear-gradient(180deg, hsl(var(--background)), hsl(0 0% 10%));
+    --gradient-gold: linear-gradient(135deg, hsl(var(--accent)), hsl(45 100% 80%));
+    --gradient-blue: linear-gradient(135deg, hsl(var(--secondary)), hsl(200 100% 80%));
     
     /* Animations */
     --transition-smooth: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     --transition-bounce: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
 
-    --sidebar-background: 0 0% 10%;
-    --sidebar-foreground: 0 0% 95%;
-    --sidebar-primary: 200 100% 70%;
-    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-background: 0 0% 8%;
+    --sidebar-foreground: 0 0% 96%;
+    --sidebar-primary: 45 100% 65%;
+    --sidebar-primary-foreground: 0 0% 8%;
     --sidebar-accent: 0 0% 15%;
-    --sidebar-accent-foreground: 0 0% 95%;
-    --sidebar-border: 0 0% 20%;
-    --sidebar-ring: 200 100% 70%;
+    --sidebar-accent-foreground: 0 0% 96%;
+    --sidebar-border: 0 0% 25%;
+    --sidebar-ring: 45 100% 70%;
   }
 
   .dark {
-    --background: 0 0% 5%;
-    --foreground: 0 0% 98%;
+    --background: 0 0% 4%;
+    --foreground: 0 0% 99%;
 
     --card: 0 0% 8%;
     --card-foreground: 0 0% 98%;
@@ -83,32 +84,32 @@
     --popover: 0 0% 8%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 200 100% 75%;
-    --primary-foreground: 0 0% 100%;
+    --primary: 45 100% 70%;
+    --primary-foreground: 0 0% 6%;
 
-    --secondary: 0 0% 12%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 200 100% 75%;
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 0 0% 12%;
-    --muted-foreground: 0 0% 75%;
+    --muted: 0 0% 18%;
+    --muted-foreground: 0 0% 88%;
 
-    --accent: 45 100% 65%;
-    --accent-foreground: 0 0% 8%;
+    --accent: 45 100% 75%;
+    --accent-foreground: 0 0% 6%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 0 0% 20%;
+    --border: 0 0% 25%;
     --input: 0 0% 12%;
-    --ring: 200 100% 75%;
-    --sidebar-background: 0 0% 8%;
+    --ring: 45 100% 75%;
+    --sidebar-background: 0 0% 6%;
     --sidebar-foreground: 0 0% 98%;
-    --sidebar-primary: 200 100% 75%;
-    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-primary: 45 100% 70%;
+    --sidebar-primary-foreground: 0 0% 6%;
     --sidebar-accent: 0 0% 12%;
     --sidebar-accent-foreground: 0 0% 98%;
-    --sidebar-border: 0 0% 15%;
-    --sidebar-ring: 200 100% 75%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 45 100% 75%;
   }
 }
 
@@ -119,26 +120,36 @@
 
   body {
     @apply bg-background text-foreground font-sans;
+    /* Melhor contraste para o texto do body */
+    color: hsl(var(--foreground));
   }
 }
 
 @layer components {
-  /* 3D Text Effects com cores atualizadas */
+  /* 3D Text Effects com dourado */
   .text-3d {
     text-shadow: 
       0 1px 0 hsl(var(--primary-dark)),
       0 2px 0 hsl(var(--primary-dark)),
       0 3px 0 hsl(var(--primary-dark)),
-      0 4px 8px hsl(var(--primary) / 0.3),
-      0 8px 16px hsl(var(--primary) / 0.2);
+      0 4px 8px hsl(var(--primary) / 0.4),
+      0 8px 16px hsl(var(--primary) / 0.3);
     transform: perspective(500px) rotateX(15deg);
+    color: hsl(var(--foreground)); /* Texto mais brilhante */
   }
 
   .text-glow {
     text-shadow: 
-      0 0 20px hsl(var(--accent) / 0.8),
-      0 0 40px hsl(var(--accent) / 0.6),
-      0 0 60px hsl(var(--accent) / 0.4);
+      0 0 20px hsl(var(--accent) / 0.9),
+      0 0 40px hsl(var(--accent) / 0.7),
+      0 0 60px hsl(var(--accent) / 0.5);
+    color: hsl(var(--foreground)); /* Texto brilhante */
+  }
+
+  /* Texto com alto contraste */
+  .text-high-contrast {
+    color: hsl(var(--foreground));
+    font-weight: 500;
   }
 
   /* Idle timer warning animation */
@@ -153,15 +164,17 @@
     }
   }
 
-  /* 3D Button Effects com azul claro */
+  /* 3D Button Effects com dourado como padrão */
   .btn-3d {
-    background: var(--gradient-primary);
+    background: var(--gradient-primary); /* Dourado por padrão */
     box-shadow: var(--shadow-3d);
     transform: translateY(0);
     transition: var(--transition-smooth);
     border: none;
     position: relative;
     overflow: hidden;
+    color: hsl(var(--primary-foreground));
+    font-weight: 600;
   }
 
   .btn-3d:hover {
@@ -174,15 +187,30 @@
     box-shadow: var(--shadow-3d);
   }
 
-  /* Gold accent button variant */
+  /* Gold accent button variant - ainda mais dourado */
   .btn-gold {
     background: var(--gradient-gold);
-    box-shadow: 0 8px 32px hsl(var(--accent) / 0.3), 0 4px 16px hsl(var(--accent) / 0.2);
+    box-shadow: 0 8px 32px hsl(var(--accent) / 0.4), 0 4px 16px hsl(var(--accent) / 0.3);
     color: hsl(var(--accent-foreground));
+    font-weight: 700;
   }
 
   .btn-gold:hover {
-    box-shadow: 0 12px 48px hsl(var(--accent) / 0.4), 0 6px 24px hsl(var(--accent) / 0.3);
+    box-shadow: 0 12px 48px hsl(var(--accent) / 0.5), 0 6px 24px hsl(var(--accent) / 0.4);
+    transform: translateY(-3px);
+  }
+
+  /* Blue button variant para casos específicos */
+  .btn-blue {
+    background: var(--gradient-blue);
+    box-shadow: 0 8px 32px hsl(var(--secondary) / 0.3), 0 4px 16px hsl(var(--secondary) / 0.2);
+    color: hsl(var(--secondary-foreground));
+    font-weight: 600;
+  }
+
+  .btn-blue:hover {
+    box-shadow: 0 12px 48px hsl(var(--secondary) / 0.4), 0 6px 24px hsl(var(--secondary) / 0.3);
+    transform: translateY(-2px);
   }
 
   /* Floating Animation */
@@ -250,16 +278,16 @@
     }
   }
 
-  /* Pin pulsing animation com azul claro */
+  /* Pin pulsing animation com dourado */
   @keyframes pulse {
     0% {
-      box-shadow: 0 0 0 0 rgba(135, 206, 250, 0.7);
+      box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7);
     }
     70% {
-      box-shadow: 0 0 0 10px rgba(135, 206, 250, 0);
+      box-shadow: 0 0 0 10px rgba(255, 215, 0, 0);
     }
     100% {
-      box-shadow: 0 0 0 0 rgba(135, 206, 250, 0);
+      box-shadow: 0 0 0 0 rgba(255, 215, 0, 0);
     }
   }
 }

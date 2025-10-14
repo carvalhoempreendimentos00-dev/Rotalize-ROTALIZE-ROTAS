@@ -2,119 +2,113 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Rotas Braz Design System - Orange-themed with 3D effects */
+/* Rotas Braz Design System - Black, Gold & Light Blue themed with 3D effects */
 
 @layer base {
   :root {
     /* Core Background Colors */
-    --background: 0 0% 100%;
-    --foreground: 30 20% 15%;
+    --background: 0 0% 8%;  /* Preto escuro */
+    --foreground: 0 0% 95%; /* Branco para textos */
 
     /* Card System */
-    --card: 0 0% 100%;
-    --card-foreground: 30 20% 15%;
+    --card: 0 0% 12%;  /* Preto um pouco mais claro */
+    --card-foreground: 0 0% 95%; /* Branco */
 
     /* Popover System */
-    --popover: 0 0% 100%;
-    --popover-foreground: 30 20% 15%;
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 95%;
 
-    /* Orange Primary System */
-    --primary: 25 95% 53%;  /* Vibrant Orange */
-    --primary-foreground: 0 0% 100%;
-    --primary-glow: 25 100% 60%;
-    --primary-dark: 25 85% 45%;
+    /* Light Blue Primary System (para botões) */
+    --primary: 200 100% 70%;  /* Azul claro vibrante */
+    --primary-foreground: 0 0% 100%; /* Branco */
+    --primary-glow: 200 100% 80%;
+    --primary-dark: 200 90% 60%;
 
-    /* Secondary System */
-    --secondary: 30 25% 96%;
-    --secondary-foreground: 30 20% 15%;
+    /* Secondary System (tons de preto/cinza) */
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 95%;
 
     /* Muted System */
-    --muted: 30 15% 95%;
-    --muted-foreground: 30 15% 45%;
+    --muted: 0 0% 18%;
+    --muted-foreground: 0 0% 70%;
 
-    /* Accent System */
-    --accent: 25 95% 53%;
-    --accent-foreground: 0 0% 100%;
+    /* Gold Accent System */
+    --accent: 45 100% 60%;  /* Dourado vibrante */
+    --accent-foreground: 0 0% 10%; /* Preto para contraste */
 
     /* Status Colors */
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
     /* Interactive Elements */
-    --border: 30 20% 90%;
-    --input: 30 20% 95%;
-    --ring: 25 95% 53%;
+    --border: 0 0% 25%;
+    --input: 0 0% 15%;
+    --ring: 200 100% 70%; /* Azul claro para focus */
 
     /* Design System Tokens */
     --radius: 0.75rem;
     
-    /* 3D Effects & Shadows */
+    /* 3D Effects & Shadows com novas cores */
     --shadow-3d: 0 8px 32px hsl(var(--primary) / 0.3), 0 4px 16px hsl(var(--primary) / 0.2);
     --shadow-3d-hover: 0 12px 48px hsl(var(--primary) / 0.4), 0 6px 24px hsl(var(--primary) / 0.3);
-    --shadow-glow: 0 0 40px hsl(var(--primary-glow) / 0.6);
-    --shadow-soft: 0 4px 20px hsl(30 20% 15% / 0.1);
+    --shadow-glow: 0 0 40px hsl(var(--accent) / 0.6); /* Glow dourado */
+    --shadow-soft: 0 4px 20px hsl(0 0% 0% / 0.3);
 
     /* Gradients */
     --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
-    --gradient-background: linear-gradient(180deg, hsl(var(--background)), hsl(30 15% 98%));
+    --gradient-background: linear-gradient(180deg, hsl(var(--background)), hsl(0 0% 12%));
+    --gradient-gold: linear-gradient(135deg, hsl(var(--accent)), hsl(45 100% 70%));
     
     /* Animations */
     --transition-smooth: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     --transition-bounce: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
 
-    --sidebar-background: 0 0% 98%;
-
-    --sidebar-foreground: 240 5.3% 26.1%;
-
-    --sidebar-primary: 240 5.9% 10%;
-
-    --sidebar-primary-foreground: 0 0% 98%;
-
-    --sidebar-accent: 240 4.8% 95.9%;
-
-    --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-background: 0 0% 10%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 200 100% 70%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 15%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 200 100% 70%;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    --background: 0 0% 5%;
+    --foreground: 0 0% 98%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 98%;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 98%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 200 100% 75%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 98%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 75%;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 45 100% 65%;
+    --accent-foreground: 0 0% 8%;
 
     --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
+    --border: 0 0% 20%;
+    --input: 0 0% 12%;
+    --ring: 200 100% 75%;
+    --sidebar-background: 0 0% 8%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 200 100% 75%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-accent: 0 0% 12%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 0 0% 15%;
+    --sidebar-ring: 200 100% 75%;
   }
 }
 
@@ -129,7 +123,7 @@
 }
 
 @layer components {
-  /* 3D Text Effects */
+  /* 3D Text Effects com cores atualizadas */
   .text-3d {
     text-shadow: 
       0 1px 0 hsl(var(--primary-dark)),
@@ -142,9 +136,9 @@
 
   .text-glow {
     text-shadow: 
-      0 0 20px hsl(var(--primary-glow) / 0.8),
-      0 0 40px hsl(var(--primary-glow) / 0.6),
-      0 0 60px hsl(var(--primary-glow) / 0.4);
+      0 0 20px hsl(var(--accent) / 0.8),
+      0 0 40px hsl(var(--accent) / 0.6),
+      0 0 60px hsl(var(--accent) / 0.4);
   }
 
   /* Idle timer warning animation */
@@ -159,7 +153,7 @@
     }
   }
 
-  /* 3D Button Effects */
+  /* 3D Button Effects com azul claro */
   .btn-3d {
     background: var(--gradient-primary);
     box-shadow: var(--shadow-3d);
@@ -178,6 +172,17 @@
   .btn-3d:active {
     transform: translateY(1px);
     box-shadow: var(--shadow-3d);
+  }
+
+  /* Gold accent button variant */
+  .btn-gold {
+    background: var(--gradient-gold);
+    box-shadow: 0 8px 32px hsl(var(--accent) / 0.3), 0 4px 16px hsl(var(--accent) / 0.2);
+    color: hsl(var(--accent-foreground));
+  }
+
+  .btn-gold:hover {
+    box-shadow: 0 12px 48px hsl(var(--accent) / 0.4), 0 6px 24px hsl(var(--accent) / 0.3);
   }
 
   /* Floating Animation */
@@ -245,16 +250,16 @@
     }
   }
 
-  /* Pin pulsing animation */
+  /* Pin pulsing animation com azul claro */
   @keyframes pulse {
     0% {
-      box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.7);
+      box-shadow: 0 0 0 0 rgba(135, 206, 250, 0.7);
     }
     70% {
-      box-shadow: 0 0 0 10px rgba(37, 99, 235, 0);
+      box-shadow: 0 0 0 10px rgba(135, 206, 250, 0);
     }
     100% {
-      box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+      box-shadow: 0 0 0 0 rgba(135, 206, 250, 0);
     }
   }
 }
